@@ -16,22 +16,25 @@ Welcome to the 2023-PowerPlay wiki!
 
 ## Gamepad 2
 
-// left analog stick horizontal axis
+/**
+	 * left analog stick horizontal axis
+	 */
+	public float left_stick_x = 0f;
 
-public float left_stick_x = 0f;
+	/**
+	 * left analog stick vertical axis
+	 */
+	public float left_stick_y = 0f;
 
-//left analog stick vertical axis
+	/**
+	 * right analog stick horizontal axis
+	 */
+	public float right_stick_x = 0f;
 
-public float left_stick_y = 0f;
-
-
-// right analog stick horizontal axis
-
-public float right_stick_x = 0f;
-
-// right analog stick vertical axis
-
-public float right_stick_y = 0f;
+	/**
+	 * right analog stick vertical axis
+	 */
+	public float right_stick_y = 0f;
 
 	/**
 	 * dpad up
