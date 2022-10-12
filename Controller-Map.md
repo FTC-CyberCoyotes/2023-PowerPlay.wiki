@@ -15,49 +15,34 @@ Welcome to the 2023-PowerPlay wiki!
 * **gamepad1.right_stick_x** Rotating the robot
 
 ## Gamepad 2
+// left analog stick horizontal axis
+public float left_stick_x = 0f;
 
-/**
-	 * left analog stick horizontal axis
-	 */
-	public float left_stick_x = 0f;
+// left analog stick vertical axis
+public float left_stick_y = 0f;
 
-	/**
-	 * left analog stick vertical axis
-	 */
-	public float left_stick_y = 0f;
+// right analog stick horizontal axis
+public float right_stick_x = 0f;
 
-	/**
-	 * right analog stick horizontal axis
-	 */
-	public float right_stick_x = 0f;
+// right analog stick vertical axis
+public float right_stick_y = 0f;
 
-	/**
-	 * right analog stick vertical axis
-	 */
-	public float right_stick_y = 0f;
+// dpad up
+// Lift to high goal height
+public boolean dpad_up = false;
 
-	/**
-	 * dpad up
-	 */
-	public boolean dpad_up = false;
+// dpad down
+// Lift to ground height
+public boolean dpad_down = false;
 
-	/**
-	 * dpad down
-	 */
-	public boolean dpad_down = false;
+// dpad left
+// Lift to medium goal height
+public boolean dpad_left = false;
 
-	/**
-	 * dpad left
-	 */
-	public boolean dpad_left = false;
+// dpad right
+public boolean dpad_right = false;
 
-	/**
-	 * dpad right
-	 */
-	public boolean dpad_right = false;
-
-	/**
-	 * button a
+// button a
 	 */
 	public boolean a = false;
 
