@@ -15,6 +15,12 @@ Welcome to the 2023-PowerPlay wiki!
 * **gamepad1.right_stick_x** Rotating the robot
 
 ## Gamepad 2
+* **gamepad2.dpad_down** // Set lift for intake
+* ** // Set lift for driving around
+* ** // Set lift to Low Junction
+* ** //Set lift to Medium Junction
+* ** //Set lift to High Junction
+
 // left analog stick horizontal axis
 
 public float left_stick_x = 0f;
