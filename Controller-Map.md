@@ -16,84 +16,85 @@ Welcome to the 2023-PowerPlay wiki!
 
 ## Gamepad 2
 // left analog stick horizontal axis
+
 public float left_stick_x = 0f;
 
 // left analog stick vertical axis
+
 public float left_stick_y = 0f;
 
 // right analog stick horizontal axis
+
 public float right_stick_x = 0f;
 
 // right analog stick vertical axis
+
 public float right_stick_y = 0f;
 
 // dpad up
-// Lift to high goal height
+
+// **Set lift to high goal height**
+
 public boolean dpad_up = false;
 
 // dpad down
+
 // Lift to ground height
+
 public boolean dpad_down = false;
 
 // dpad left
+
 // Lift to medium goal height
+
 public boolean dpad_left = false;
 
 // dpad right
+
 public boolean dpad_right = false;
 
 // button a
-	 */
-	public boolean a = false;
 
-	/**
-	 * button b
-	 */
-	public boolean b = false;
+public boolean a = false;
 
-	/**
-	 * button x
-	 */
-	public boolean x = false;
+// button b
 
-	/**
-	 * button y
-	 */
-	public boolean y = false;
+public boolean b = false;
 
-	/**
-	 * button guide - often the large button in the middle of the controller. The OS may
-	 * capture this button before it is sent to the app; in which case you'll never
-	 * receive it.
-	 */
-	public boolean guide = false;
+// button x
 
-	/**
-	 * button start
-	 */
-	public boolean start = false;
+public boolean x = false;
 
-	/**
-	 * button back
-	 */
-	public boolean back = false;
+// button y
 
-	/**
-	 * button left bumper
-	 */
-	public boolean left_bumper = false;
+public boolean y = false;
 
-	/**
-	 * button right bumper
-	 */
-	public boolean right_bumper = false;
+// button guide - often the large button in the middle of the controller. The OS may capture this button before it is sent to the app; in which case you'll never receive it.
 
-	/**
-	 * left trigger
-	 */
-	public float left_trigger = 0f;
+public boolean guide = false;
 
-	/**
-	 * right trigger
-	 */
-	public float right_trigger = 0f;
+// button start
+
+public boolean start = false;
+
+// button back
+
+public boolean back = false;
+
+// button left bumper
+
+** Lift set to junction height, just off the ground **
+
+public boolean left_bumper = false;
+
+// button right bumper
+
+public boolean right_bumper = false;
+
+// left trigger
+
+public float left_trigger = 0f;
+
+// right trigger
+
+public float right_trigger = 0f;
