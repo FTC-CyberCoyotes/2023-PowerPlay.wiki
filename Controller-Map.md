@@ -16,10 +16,11 @@ Welcome to the 2023-PowerPlay wiki!
 
 ## Gamepad 2
 * **gamepad2.dpad_down** // Set lift for intake
-* ** // Set lift for driving around
-* ** // Set lift to Low Junction
-* ** //Set lift to Medium Junction
-* ** //Set lift to High Junction
+* gamepad2.left_bumper  // Set lift to ground junction height
+* gamepad2.dpad_down // Set lift to on-the-ground height
+* gamepad2.dpad_right // Set lift top low height
+* gamepad2.dpad_left // Set lift to medium height
+            */
 
 // left analog stick horizontal axis
 
